@@ -6,13 +6,19 @@ This independent archive preserves the website of the Image Analysis Collaborato
 
 ## A brief history
 
-The IAC opened in September 2022 with funding from the HMS Foundry and the Department of Systems Biology. Image Clinics began in October and teaching in November.
+The IAC opened in September 2022 with funding from the HMS Foundry and was based in the Department of Systems Biology. Image Clinics began in October and teaching in November.
 
-By February 2025, the IAC had worked with more than 400 HMS researchers across all preclinical departments. The team had run 15 workshops, contributed to five other courses, held 93 Image Clinics for 59 research groups and undertaken 18 longer-term collaborations.
+By February 2025, the IAC had worked with more than 400 HMS researchers across all preclinical departments. The team had run 15 workshops, contributed to five other courses, held 93 Image Clinics for 59 research groups and undertaken 18 longer-term collaborations, primarily with researchers in the HMS Quad's preclinical departments, as well as at affiliated hospitals.
 
 These figures come from *Image Analysis Training and Support*, the February 2025 renewal application to the HMS Foundry, and accompanying letters. Activities continued after February.
 
-In the summer of 2025, the Department of Systems Biology decided to discontinue the IAC, citing financial constraints. Operations wound down that fall. Several members continued their work at Harvard Medical School into 2026.
+The IAC's operations wound down in the autumn of 2025. Several members continued their work at Harvard Medical School into 2026.
+
+## Funding and grant activities
+
+Through research collaborations and grant applications, the IAC secured additional funding from the Core for Computational Biomedicine (CCB), ARPA-H through the [DARTS project](https://arpa-h.gov/explore-funding/awards/671), and internal technology development programmes, including the Dean's Innovation Awards.
+
+Separately, in 2024, the IAC director, Simon F. Nørrelykke, was one of three principal investigators (MPIs) on the original NIH R25 application *Training a new generation of biologists in quantitative bioimaging with Microtutor*. The proposal was funded in 2025 ([R25GM160672](https://reporter.nih.gov/project-details/11218797)).
 
 ## Scope of the archive
 
