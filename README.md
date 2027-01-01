@@ -22,7 +22,7 @@ Descriptions of services, affiliations and contact details are historical. Booki
 
 ## About the website
 
-Simon F. Nørrelykke built the first site with Hugo in 2022. Ranit Karmakar built the HTML version with contributions from the IAC team.
+This archive is based on the website designed and built in HTML by Ranit Karmakar in 2024, with contributions from the IAC team. It replaced the original Hugo-based website built by Simon F. Nørrelykke in 2022.
 
 ## View a local copy
 
