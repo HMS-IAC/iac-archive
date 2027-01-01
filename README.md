@@ -27,3 +27,97 @@ Simon F. Nørrelykke built the first site with Hugo in 2022. Ranit Karmakar buil
 ## View a local copy
 
 From the folder containing `index.html`, run `python3 -m http.server 1316 --bind 127.0.0.1` and open [the local site](http://127.0.0.1:1316/). Some fonts, scripts and linked resources need internet access.
+
+
+## Maintenance and publication
+
+### Repository arrangement
+
+The sole actively maintained website repository is
+[HMS-IAC/iac-archive](https://github.com/HMS-IAC/iac-archive).
+
+The published website is:
+
+https://hms-iac.github.io/iac-archive/
+
+The original website was hosted at `https://iac.hms.harvard.edu`.
+
+The historical reference is commit `06a2e34` of the original
+website, dated 15 October 2025, representing the website as
+of 31 October 2025.
+
+Two private repositories are retained for historical reference:
+
+- `HMS-IAC/iac-website`: original website and Git history.
+- `norsimon/iac-archive`: archive preparation and development
+  history, retired and archived on 1 January 2027.
+
+Neither needs to be maintained in parallel with this repository.
+
+### Editing and publishing
+
+Simon F. Nørrelykke and Ranit Karmakar have write access.
+
+The website consists of static HTML, CSS, JavaScript and
+associated assets. No site generator or build step is required.
+
+1. Clone this repository and authenticate with GitHub.
+2. Before editing, run `git pull --ff-only origin main`.
+3. Make the desired corrections or additions.
+4. Preview locally using the instructions above.
+5. Check affected pages, assets and links.
+6. Review the Git diff, stage the intended files and commit.
+7. Push to `main`.
+8. Verify the GitHub Pages deployment and affected live pages.
+
+GitHub Pages publishes from the root of the `main` branch.
+Either maintainer can publish changes.
+
+### Preservation policy
+
+Preserve the historical website and its scientific content.
+Correct errors, repair broken links and add relevant publications
+or project information where appropriate.
+
+Do not reactivate obsolete booking, subscription or meeting
+services, or present historical affiliations as current.
+
+Retain the archive notices and independent-status disclaimer.
+
+When adding or removing pages, review navigation, the internal
+search index, canonical URLs and `sitemap.xml`.
+
+### Analytics and search engines
+
+Google Analytics 4 and Google Search Console were configured
+during publication. Analytics data collection was verified and
+the sitemap submitted.
+
+Retain the analytics privacy information and opt-out mechanism.
+The opt-out mechanism has not been independently retested
+following publication.
+
+Keep `googled178a102e0eb59ce.html` in the website root.
+It verifies ownership in Google Search Console.
+
+The archive is intended to remain publicly discoverable.
+
+### External dependencies
+
+Some fonts, scripts, maps and scientific resources are hosted
+externally. These may change or become unavailable.
+
+The contact page retains the original Google Maps embed.
+It uses current map data, not a historical snapshot.
+
+### Publication audit
+
+On 1 January 2027, an automated link audit covered 72 HTML
+pages and 250 unique external URLs, excluding BoBiAC.
+
+No broken internal targets or HTTP 404/410 responses were
+found. Some external sites rejected automated requests, so
+not every external destination could be verified.
+
+The original contact map was restored and its live rendering
+verified.
