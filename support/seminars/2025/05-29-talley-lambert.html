@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en"><head>
+  
+  <meta charset="utf-8"><meta name="theme-color" content="#f5f5f5"><script src="../../../assets/js/scripts.js"></script>
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talley Lambert — Simulating microscopy images with microsim, 2025 | IAC at HMS</title>
+        <meta name="description" content="Talley Lambert demonstrated how to simulate realistic light microscopy images with microsim at the IAC seminar on 29 May 2025.">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Image Analysis Collaboratory · 2022–2025 Archive">
+        <meta property="og:title" content="Talley Lambert — Simulating microscopy images with microsim, 2025 | IAC at HMS">
+        <meta property="og:description" content="Talley Lambert demonstrated how to simulate realistic light microscopy images with microsim at the IAC seminar on 29 May 2025.">
+        <link rel="canonical" href="https://hms-iac.github.io/iac-archive/support/seminars/2025/05-29-talley-lambert.html">
+        <meta property="og:url" content="https://hms-iac.github.io/iac-archive/support/seminars/2025/05-29-talley-lambert.html">
+        <meta property="og:image" content="https://hms-iac.github.io/iac-archive/assets/img/logos/logo.png">
+        <meta property="og:image:alt" content="Image Analysis Collaboratory logo">
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:title" content="Talley Lambert — Simulating microscopy images with microsim, 2025 | IAC at HMS">
+        <meta name="twitter:description" content="Talley Lambert demonstrated how to simulate realistic light microscopy images with microsim at the IAC seminar on 29 May 2025.">
+        <meta name="twitter:image" content="https://hms-iac.github.io/iac-archive/assets/img/logos/logo.png">
+        <meta name="twitter:image:alt" content="Image Analysis Collaboratory logo">
+    <link rel="icon" type="image/x-icon" href="../../../assets/img/logos/logo.png">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700|Lato:400,700,400italic,700italic" rel="stylesheet">
+    <link href="../../../assets/css/styles.css" rel="stylesheet">
+    <script src="https://use.fontawesome.com/releases/v6.5.2/js/all.js" crossorigin="anonymous"></script>
+
+<link rel="stylesheet" href="../../../archive.css"><meta name="robots" content="noindex,nofollow"><script defer src="../../../analytics.js"></script></head><body id="page-top">
+    <aside class="iac-mark" aria-label="Archived website"><a href="../../../archive.html"><strong>Archive</strong><span>2022–2025</span><span class="iac-note">Independent archive · Historical information only</span><u>About this archive</u></a></aside><nav class="navbar navbar-expand-lg bg-primary fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="../../../index.html">
+                <img src="../../../assets/img/logos/logo_white_.png" alt="Logo">
+                Image Analysis Collaboratory
+            </a>
+            <button class="navbar-toggler font-weight-bold bg-primary text-white rounded" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                Menu
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ms-auto">
+                    
+                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="../../../index.html" aria-label="Home"><i class="fas fa-home"></i></a></li>
+                    <li class="nav-item dropdown mx-0 mx-lg-1">
+                        <a class="nav-link dropdown-toggle py-3 px-0 px-lg-3 rounded" href="#" id="navbarDropdown1" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            About
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown1">
+                            <li><a class="dropdown-item" href="../../../about/mission.html">Mission</a></li>
+                            <li><a class="dropdown-item" href="../../../about/visit-us.html">Visit Us</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="../../../about/people.html">People</a></li>
+                            <li><a class="dropdown-item" href="../../../about/advisory-board.html">Advisory Board</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown mx-0 mx-lg-1">
+                        <a class="nav-link dropdown-toggle py-3 px-0 px-lg-3 rounded active" href="#" id="navbarDropdown2" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Support
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown2">
+                          <li><a class="dropdown-item" href="../../teaching.html">Teaching</a></li>
+                          <li><a class="dropdown-item" href="../../seminar.html">Seminar</a></li>
+                          <li><hr class="dropdown-divider"></li>
+                          <li><a class="dropdown-item" href="../../consult.html">Consultation</a></li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown mx-0 mx-lg-1">
+                        <a class="nav-link dropdown-toggle py-3 px-0 px-lg-3 rounded" href="#" id="navbarDropdown3" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Research
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown3">
+                            <li><a class="dropdown-item" href="../../../research/research-interest.html">Research Interests</a></li>
+                            <li><a class="dropdown-item" href="../../../research/projects.html">Projects</a></li>
+                            <li><a class="dropdown-item" href="../../../research/publications.html">Publications</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="../../../research/collaborate.html">Collaborate</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown mx-0 mx-lg-1">
+                        <a class="nav-link dropdown-toggle py-3 px-0 px-lg-3 rounded" href="#" id="navbarDropdown4" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Resources
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown4">
+                                <li><a class="dropdown-item" href="https://hms-iac.github.io/Bioimage-Analysis-on-O2/GUI/index.html" target="_blank">Bioimage Analysis on O2</a></li>
+                                <li><a class="dropdown-item" href="../../../resources/imaris.html">Imaris</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="../../../resources/teaching-material.html">Teaching Material</a></li>
+                                <li><a class="dropdown-item" href="../../../resources/learning.html">Learning Image Analysis</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="../../../resources/events.html">Events</a></li>
+                                <li><a class="dropdown-item" href="../../../resources/networks.html">Networks</a></li>
+                            </ul>
+                    </li>
+                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="../../../contact.html">Contact</a></li>
+                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="../../../search.html" aria-label="Search the archive"><i class="fas fa-search"></i></a></li>
+                    <button id="theme-toggle" class="btn" aria-label="Switch light and dark modes"><i id="theme-icon" class="fas fa-moon"></i></button>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+  
+
+<section class="workshop-page">
+  <div class="container">
+    <div class="row mb-4 mt-4">
+      
+      <div class="col">
+        <h2>Simulating realistic light microscopy images using microsim</h2>
+        
+        <div class="subheading">
+          <div class="icon"><i class="fas fa-calendar"></i></div>
+          <div class="subheading-text">Date: May 29, 2025</div>
+          <div class="icon"><i class="fas fa-clock"></i></div>
+          <div class="subheading-text">Time: 11am - 12pm</div>
+          <div class="icon"><i class="fas fa-location-dot"></i></div>
+          <div class="subheading-text">HMS - Warren Alpert 563</div>
+          <div class="icon"><i class="fas fa-video"></i></div>
+          <div class="subheading-text"> <span>Online seminar · Event ended</span></div>
+        </div>
+      </div>  
+    </div>
+    <hr>
+  <h2>Abstract</h2>
+  <p>Talley will speak about using <a href="https://github.com/tlambert03/microsim">microsim</a> to simulate highly realistic fluorescence microscopy images.  Topics will include motivation for the project, design of the framework, and use cases, including generating ML training data, supporting experimental findings, and educational demonstrations. 
+  </p>
+
+  
+  <div class="speaker-section">
+    <div class="image">
+        <img src="../../../assets/img/seminars/speakers/talley-lambert.png" alt="Talley Lambert">
+    </div>
+    <div class="text">
+        <h4><a href="https://talleylambert.com/">Talley Lambert</a></h4>
+        <p>Associate Director of Imaging Technology at <a href="https://cite.hms.harvard.edu/contact/">CITE</a>
+        </p>
+        <p>Harvard Medical School</p>
+        <p><a href="https://cite.hms.harvard.edu/contact/">Website</a></p>
+        
+    </div>
+</div>
+
+
+  
+
+
+<hr>
+
+<p class="text-center">To stay updated with our upcoming workshops and seminars, subcribe to our email list.</p>
+<div class="text-center mt-4">
+  <span>Subscribe (archived)</span></div>
+
+</div>
+</section>
+
+
+
+<footer id="archive-footer" class="footer" role="contentinfo">
+  <div class="container">
+    <div class="row row-pb-md">
+      
+      <div class="col-md-3 footer-widget">
+        <div class="title">Image Analysis Collaboratory</div>
+        <img src="../../../assets/img/logos/iac_logo_black.png" alt="" style="width: 145px; max-width: 100%; height: auto;">
+      </div>
+
+      
+      <div class="col-md-2 footer-widget">
+        <div class="title">About</div>
+        <ul class="footer-links">
+          <li><a href="../../../about/mission.html">Mission</a></li>
+          <li><a href="../../../about/visit-us.html">Visit Us</a></li>
+          <li><a href="../../../about/people.html">People</a></li>
+            <li><a href="../../../about/advisory-board.html">Advisory Board</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-2 footer-widget">
+        <div class="title">Support</div>
+        <ul class="footer-links">
+          <li><a href="../../../support/teaching.html">Teaching</a></li>
+          <li><a href="../../../support/seminar.html">Seminars</a></li>
+          <li><a href="../../../support/consult.html">Consultation</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-2 footer-widget">
+        <div class="title">Research</div>
+        <ul class="footer-links">
+          <li><a href="../../../research/research-interest.html">Research Interests</a></li>
+          <li><a href="../../../research/projects.html">Projects</a></li>
+          <li><a href="../../../research/publications.html">Publications</a></li>
+          <li><a href="../../../research/collaborate.html">Collaborate</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-2 footer-widget">
+        <div class="title">Resources</div>
+        <ul class="footer-links">
+          <li><a href="https://hms-iac.github.io/Bioimage-Analysis-on-O2/GUI/index.html" target="_blank">Bioimage Analysis on O2</a></li>
+            <li><a href="../../../resources/imaris.html">Imaris</a></li>  
+          <li><a href="../../../resources/teaching-material.html">Teaching Material</a></li>
+          <li><a href="../../../resources/learning.html">Learning Image Analysis</a></li>
+          <li><a href="../../../resources/events.html">Events</a></li>
+          <li><a href="../../../resources/networks.html">Networks</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-2 footer-widget">
+        <div class="title">Contact</div>
+        <ul class="footer-links">
+          <li>LHRRB 105, <br> 45 Shattuck Street, <br> Boston MA 02115</li>
+          <li>
+        </li></ul>
+        <div class="social-icons">
+          <a href="https://x.com/HMS_IAC" aria-label="IAC on X (Twitter)"><i class="fab fa-twitter"></i></a>
+          <a href="https://github.com/HMS-IAC" aria-label="IAC on GitHub"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="row copyright">
+      <div class="col-md-12 text-center">
+        <p>
+          <small class="block">© 2024 <a href="../../../index.html">Image Analysis Collaboratory</a>. All Rights Reserved.</small>
+          <small class="block">Designed by <a href="https://github.com/rkarmaka" target="_blank">Ranit Karmakar</a></small>
+            <small class="block"><a href="../../../archive.html#privacy">Privacy</a> <span data-iac-off>· <a data-iac-off href="../../../archive.html?analytics=off#privacy">Turn off Google Analytics</a></span></small>
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+</body></html>
